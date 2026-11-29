@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:23:55.5113483+03:00",
+  "updatedAt": "2026-11-29T10:24:29.2101764+03:00",
   "articles": [
     {
       "id": "hz-mehdi-nin-kimliginin-gizli-kalmasindaki-hikmetler",
@@ -30,6 +30,16 @@
       "coverImageUrl": "https://g.fmanager.net/files/tr/articles/2026/11/Allah-in-dogadaki-sanatindan-ilham-alan-tasarimlar-biyomimikri/makale-kapak-sonsuz-adalet-9-420.jpg",
       "readingMinutes": 7,
       "file": "articles/Allah-in-dogadaki-sanatindan-ilham-alan-tasarimlar-biyomimikri.json"
+    },
+    {
+      "id": "her-adimda-tecelli-eden-bir-yaratilis-mucizesi",
+      "sourceId": "harunyahya",
+      "title": "Her Adımda Tecelli Eden Bir Yaratılış Mucizesi",
+      "publishedAt": "2026-11-24",
+      "category": "İman Hakikatleri Ve Yaratılış Mucizesi",
+      "coverImageUrl": "https://g.fmanager.net/files/tr/articles/2026/11/her-adimda-tecelli-eden-bir-yaratilis-mucizesi/makale-kapak-sonsuz-adalet-318.jpg",
+      "readingMinutes": 9,
+      "file": "articles/her-adimda-tecelli-eden-bir-yaratilis-mucizesi.json"
     },
     {
       "id": "hz-isa-nin-as-yeniden-gelisi-buyuk-bir-mujdedir",
